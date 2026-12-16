@@ -1,3 +1,5 @@
+[English](README.md) | **Tiếng Việt**
+
 # 🚀 C# .NET 10 Clean Architecture & Zero Trust Authorization
 
 Một dự án mẫu (Template/Demo) được xây dựng trên nền tảng **.NET 10**, áp dụng triệt để các tiêu chuẩn kỹ thuật phần mềm hiện đại như **Clean Architecture**, **CQRS** (Command Query Responsibility Segregation), **Domain-Driven Design (DDD)** và hệ thống phân quyền an ninh tối đa **Zero Trust Multi-Layer Authorization**. 

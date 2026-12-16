@@ -1,3 +1,5 @@
+**English** | [Tiếng Việt](README-vi.md)
+
 # .NET 10 Clean Architecture & Zero Trust Authorization
 
 A reference Web API template on **.NET 10** demonstrating **Clean Architecture**, **CQRS with MediatR**, **Domain-Driven Design**, and a **Zero Trust multi-layer authorization** pipeline — built to show how a scalable, testable codebase keeps business logic completely separate from infrastructure (database, UI, security).
