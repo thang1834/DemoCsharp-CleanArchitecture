@@ -61,4 +61,4 @@ dotnet test   # Application-layer unit tests
 
 ## License
 
-No license file yet — all rights reserved by the author. <!-- TODO: add a LICENSE file (e.g. MIT) if you want others to reuse this template -->
+MIT — see [`LICENSE`](LICENSE).
